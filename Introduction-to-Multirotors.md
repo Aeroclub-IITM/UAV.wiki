@@ -8,7 +8,7 @@ MultiCopters are aerodynamically unstable and absolutely require an on-board com
 
 2. [Motors](https://github.com/Aeroclub-IITM/UAV/wiki/Motors)
 
-3. ESCs
+3. [ESCs](https://github.com/Aeroclub-IITM/UAV/wiki/ESC)
 
 4. Flight controller 
 
