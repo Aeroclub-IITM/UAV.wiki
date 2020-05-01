@@ -14,4 +14,6 @@ MultiCopters are aerodynamically unstable and absolutely require an on-board com
 
 5. Transmitter and Reciever
 
+6. Batteries
+
 ![image](https://github.com/Aeroclub-IITM/UAV/blob/master/images/basic.jpg)
