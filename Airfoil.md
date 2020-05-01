@@ -38,6 +38,30 @@ has a slight camber.
 
 * Reflexed – The trailing edge turns up slightly causing the camber to change to negative toward the aft of the airfoil, giving a positive twist to the lift (positive to the front and negative to the rear). This type of airfoil commonly found on flying wings without a horizontal stabilizer.
 
-It should be noted that airfoils which have the same basic shape within a family, will also have
-common flight characteristics. Any differences between them will be small and on the order of
-landing a little faster and not an immediate loop into the ground on take-off.
+It should be noted that airfoils which have the same basic shape within a family, will also have common flight characteristics. Any differences between them will be small and on the order of landing a little faster and not an immediate loop into the ground on take-off.
+
+![airfoil2](https://github.com/Aeroclub-IITM/UAV/blob/master/images/airfoil.png)
+
+Rule of Thumb for Airfoil Selection:
+
+Choosing an appropriate airfoil family for any given design is usually simple. If the plane is to be a precision aerobat then a symmetrical airfoil is most appropriate because it flies the same in any given attitude. A true aerobat should always have symmetrical tail surfaces too. While flat (slab) surfaces, which are symmetrical sections by definition, work well for tail surfaces up to a point they aren't as good as a true airfoil.
+If the plane is to fly slowly or carry a heavy load (but is not intended to do aerobatics) then a
+semi-symmetrical or under-cambered airfoil should be considered.For secondary trainers, sailplanes and sport aerobatic biplanes a semi-symmetrical is common choice. If the biplane is intended to do precision aerobatics, however, then a fully symmetrical airfoil should be used.
+
+True flat-bottom airfoils are generally a poor choice for any design. They are next to impossible to trim properly because they are extremely speed sensitive. It is possible to trim this trait out, but it means spending hours tweaking the wing incidence, decalage (angle difference between the upper and lower wings of a biplane), and engine thrust.
+
+Modified Flat bottom airfoils are used for powered aircraft that are willing to make the
+compromise of having more drag in exchange for slow flight or high lift capabilities. They do not
+penetrate the air well but can stay aloft at very low speeds.
+
+How thick should the airfoil be? Wing thickness is a compromise between speed and lift. A thicker wing has more drag but more lift and is capable of slower flight. Thicker wings also tend to "bounce" around more in the air because they can't cut through it as easily. A thinner wing produces less lift but is faster.
+One other thing to note is that as wings get thicker they also become stronger. If a wing is thick it is easy to build it strong using conventional construction techniques. If the wing is thin then more exotic techniques are required to prevent the wing from breaking in flight. Most sport designs have airfoils in the range of 14% to 16% thick. These airfoils have proven to be safe with few or no bad habits at reasonable wing loadings and can slow down nicely to land.We normally use airfoils from 12% to 18% depending on the aircraft and drop down to about 10%
+thick for an extremely fast model.
+
+Selection Trade-offs within airfoil families:
+A thinner airfoil flies and lands a little faster and is smoother, but a similar one that is a little thicker can perform aerobatics in a tighter volume.
+The leading edge radius takes the lead role in stall characteristics. A sharp (small radius) leading edge typically has a shallow stall angle. That means it will stall sooner than a blunt leading edge. Therefore, a smaller leading edge radius will allow sharper stall maneuvers, and a wide one will give a gentler stall.
+
+Stall Characteristics:
+
+In addition to the leading edge radius, washout can be used to improve (lessen) stall characteristics. Washout simply means the wing is built with a twist (either physically or by airfoil selections) so that the wing tips are at a lower angle of incidence and stall later than the wing root thus keeping the ailerons effective longer in a stall. Washout, however, limits aerobaticcapabilities so it’s a trade-off. A better option for aerobatic aircraft is to sand the leading edge such that it becomes more blunt toward the tip.
