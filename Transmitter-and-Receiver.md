@@ -35,3 +35,5 @@
 ○ Modes
 
 ○ Size
+
+Checkout [PWM Signals](https://github.com/Aeroclub-IITM/UAV/wiki/PWM-Signals) for more details on signal send.
