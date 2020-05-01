@@ -4,7 +4,7 @@ MultiCopters are aerodynamically unstable and absolutely require an on-board com
 
 ## Basic connections
 
-1. Propellers
+1. [Propellers](https://github.com/Aeroclub-IITM/UAV/wiki/Propellers)
 
 2. Motors
 
