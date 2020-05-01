@@ -18,6 +18,7 @@ The second number is the pitch.The pitch measurement of a prop indicates how far
 
 So, pitch measurement is really only a theoretical value, but it is good enough to help you choose the right size propeller for your machine.
 
+Units are generally inches.
 
 ![Propeller](https://github.com/Aeroclub-IITM/UAV/blob/master/images/propeller.jpg)
 
