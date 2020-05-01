@@ -22,4 +22,4 @@ Units are generally inches.
 
 ![Propeller](https://github.com/Aeroclub-IITM/UAV/blob/master/images/propeller.jpg)
 
-Checkout [Airfoil](https://github.com/Aeroclub-IITM/UAV/wiki/Airfoil) section to understand how propellers generate thrust.
+Checkout [Airfoil](https://github.com/Aeroclub-IITM/UAV/wiki/Airfoil) section to understand on its design aspects.
