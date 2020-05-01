@@ -4,11 +4,20 @@ Propeller blades are twisted.Because as a blade spins, its tip slices through th
 
 Its blades are airfoils with varying [AOA](https://github.com/Aeroclub-IITM/UAV/wiki/Dictionary)(Angle Of Attack) and sizes.
 
+![twist](https://github.com/Aeroclub-IITM/UAV/blob/master/images/propellercross.jpg)
+
 Propellers differ according to
 
    ○ Diameter of propeller
 
    ○ Pitch of propellor
+
+The first number is the diameter of the imaginary disc ('arc') created by the spinning prop i.e. the length of prop from tip to tip.
+
+The second number is the pitch.The pitch measurement of a prop indicates how far, in inches, that propeller will move through the air per single revolution of the engine (i.e. every single complete turn of the prop). However, the pitch measurement of your prop must only be taken as a guideline because real-life factors come in to play to influence this distance.eg: the material of the prop, its condition, efficiency, air density on the day etc..
+
+So, pitch measurement is really only a theoretical value, but it is good enough to help you choose the right size propeller for your machine.
+
 
 ![Propeller](https://github.com/Aeroclub-IITM/UAV/blob/master/images/propeller.jpg)
 
