@@ -7,7 +7,7 @@ Most modelers have to learn from experience, knowing that the subtleties between
 Airfoil geometry can be summarized by just a few parameters. These are maximum thickness,maximum camber, position of max thickness, position of max camber, and leading edge radius.
 A reasonable airfoil section can be made, given just these parameters.
 
-Common airfoil design terms (simplified):
+## Common airfoil design terms (simplified):
 
 * Leading Edge ​ - the foremost edge of an airfoil section.
 
@@ -25,7 +25,9 @@ divided by the Chord.
 
 ![airfoil](https://github.com/Aeroclub-IITM/UAV/blob/master/images/airfoil.gif)
 
-The most common families or groupings of airfoils are:Symmetrical – Top and bottom are exactly the same. This creates an airfoil without Camber,that also produces zero lift at a zero angle of attack. All other airfoils are cambered and will produce aerodynamic lift due to their shape moving through the air.
+## The most common families or groupings of airfoils are:
+
+* Symmetrical – Top and bottom are exactly the same. This creates an airfoil without Camber,that also produces zero lift at a zero angle of attack. All other airfoils are cambered and will produce aerodynamic lift due to their shape moving through the air.
 
 * Semi-Symmetrical ​ – Like the picture shown above, the top and bottom are similar but the airfoil
 has a slight camber.
