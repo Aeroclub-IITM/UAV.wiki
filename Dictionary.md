@@ -1,0 +1,1 @@
+AOA : The angle at which this air (relative wind) strikes the propeller blade is called angle of attack (AOA). The air deflection produced by this angle causes the dynamic pressure at the engine side of the propeller blade to be greater than atmospheric pressure, creating thrust.
