@@ -9,16 +9,16 @@ A reasonable airfoil section can be made, given just these parameters.
 
 Common airfoil design terms (simplified):
 
-*Leading Edge ​ - the foremost edge of an airfoil section.
+* Leading Edge ​ - the foremost edge of an airfoil section.
 
-*Trailing Edge ​ - is its rear edge
+* Trailing Edge ​ - is its rear edge
 
-*Chord ​ (or Chord Line) - is a straight line connecting the leading and trailing edges of the airfoil
+* Chord ​ (or Chord Line) - is a straight line connecting the leading and trailing edges of the airfoil
 and the value C represents its length.
 
-*Mean or Camber Line - is the line defined by the vertical mid-point of the airfoil at every point
+* Mean or Camber Line - is the line defined by the vertical mid-point of the airfoil at every point
 along the chord.
 
-*Camber - while the calculation of Camber is more complicated than I want to get into, it can be
+* Camber - while the calculation of Camber is more complicated than I want to get into, it can be
 thought of as an average measurement of the distance between the Mean and the Chord lines
 divided by the Chord.
