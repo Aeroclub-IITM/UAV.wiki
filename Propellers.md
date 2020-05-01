@@ -21,4 +21,4 @@ So, pitch measurement is really only a theoretical value, but it is good enough 
 
 ![Propeller](https://github.com/Aeroclub-IITM/UAV/blob/master/images/propeller.jpg)
 
-Checkout Airfoil section to understand how propellers generate thrust.
+Checkout [Airfoil](https://github.com/Aeroclub-IITM/UAV/wiki/Airfoil) section to understand how propellers generate thrust.
