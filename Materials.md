@@ -14,7 +14,7 @@
 
 * ALUMINIUM
 
-* COROPLAST SHEETS
+* [COROPLAST SHEETS](https://github.com/Aeroclub-IITM/UAV/wiki/COROPLAST)
 
 * DEPRON 
 
