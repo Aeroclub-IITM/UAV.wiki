@@ -1,6 +1,6 @@
 ## Criteria
 
-* The basic features are strength and light weight.
+The basic features are strength and light weight.
 
 ## Commonly Used
 
