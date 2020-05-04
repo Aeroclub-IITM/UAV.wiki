@@ -10,7 +10,7 @@
 
 * [AERO PLY](https://github.com/Aeroclub-IITM/UAV/wiki/AERO-PLY)
 
-* MONOKOTE
+* [MONOKOTE](https://github.com/Aeroclub-IITM/UAV/wiki/MONOKOTE)
 
 * ALUMINIUM
 
