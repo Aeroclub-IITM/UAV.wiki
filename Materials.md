@@ -4,9 +4,9 @@
 
 ## Commonly Used
 
-* BALSA
+* [BALSA](https://github.com/Aeroclub-IITM/UAV/wiki/Balsa)
 
-* ALPHABOARD
+* [ALPHABOARD](https://github.com/Aeroclub-IITM/UAV/wiki/ALPHABOARD)
 
 * AERO PLY
 
