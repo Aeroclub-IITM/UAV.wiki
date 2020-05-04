@@ -12,7 +12,7 @@
 
 * [MONOKOTE](https://github.com/Aeroclub-IITM/UAV/wiki/MONOKOTE)
 
-* ALUMINIUM
+* [ALUMINIUM](https://github.com/Aeroclub-IITM/UAV/wiki/ALUMINIUM)
 
 * [COROPLAST SHEETS](https://github.com/Aeroclub-IITM/UAV/wiki/COROPLAST)
 
