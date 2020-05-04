@@ -8,7 +8,7 @@
 
 * [ALPHABOARD](https://github.com/Aeroclub-IITM/UAV/wiki/ALPHABOARD)
 
-* AERO PLY
+* [AERO PLY](https://github.com/Aeroclub-IITM/UAV/wiki/AERO-PLY)
 
 * MONOKOTE
 
