@@ -16,7 +16,7 @@
 
 * [COROPLAST SHEETS](https://github.com/Aeroclub-IITM/UAV/wiki/COROPLAST)
 
-* DEPRON 
+* [DEPRON](https://github.com/Aeroclub-IITM/UAV/wiki/DEPRON) 
 
 * CARBON AND GLASS FIBRES
 
