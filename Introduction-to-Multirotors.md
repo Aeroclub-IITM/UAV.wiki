@@ -17,3 +17,5 @@ MultiCopters are aerodynamically unstable and absolutely require an on-board com
 6. [Batteries](https://github.com/Aeroclub-IITM/UAV/wiki/Battery)
 
 ![image](https://github.com/Aeroclub-IITM/UAV/blob/master/images/basic.jpg)
+
+Check this [link](https://github.com/Aeroclub-IITM/Installation-SITL-Gazebo-ROS) for setting up simulation environment for quadcopters using ros and gazebo.
