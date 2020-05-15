@@ -16,6 +16,5 @@ Installing a firmware to other board involves these steps:
 
 ## What are parameters?
 
-* Explain on what are parameters and relation with flight.
 
 A lot of FC’s behaviour can be tuned by altering parameters. For example we can alter the parameter for minimum altitude to which the copter must take off. And firmwares like Ardupilot and PX4 provide us with many parameters to change.
