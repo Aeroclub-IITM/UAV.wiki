@@ -1,10 +1,5 @@
-## Basic structure
 
-* Positioning of clockwise and anticlockwise motors and propellers.
 
-* How the system is stable?
+[Basics of Quadrotor dynamics](https://drive.google.com/open?id=1hJ5WoXiriUcN-vLUXd9jiU7wtzkPWubY)
 
-## Dynamics
-
-* How drone yaw,pitch and roll ? (relate with first point)
 
